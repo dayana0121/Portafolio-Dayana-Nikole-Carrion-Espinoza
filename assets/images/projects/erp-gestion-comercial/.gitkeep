@@ -1,0 +1,9 @@
+Coloca aquí las imágenes del ERP de prácticas:
+
+  cover.png            → Dashboard o módulo de ventas (portada)
+  screenshot-*.png     → Galería (actualiza gallery en js/data/projects.js)
+
+Video local (opcional):
+  assets/videos/projects/erp-gestion-comercial/demo.mp4
+
+Nota: por confidencialidad, evita capturas con datos sensibles o nombre de empresa.

@@ -158,7 +158,7 @@ export const projects = [
       "CSS3",
       "JavaScript",
     ],
-    status: "Proyecto Académico (Equipo)",
+    status: "Completado (Proyecto Académico - Equipo)",
     role: "Desarrolladora Frontend",
     objective:
       "Desarrollar una plataforma integral de gestión empresarial que centralice y automatice los procesos clave de una organización, como trabajo académico en equipo para aplicar conocimientos de desarrollo web, bases de datos y arquitectura de software.",
@@ -320,6 +320,64 @@ export const projects = [
       "Creación de dashboards con Chart.js",
       "Implementación de autenticación multifactor",
     ],
+    links: {
+      github: "",
+      demo: "",
+      video: "",
+      documentation: "",
+    },
+  },
+  {
+    id: "erp-gestion-comercial",
+    slug: "erp-gestion-comercial",
+    name: "ERP de Gestión Comercial y Operativa",
+    shortDescription:
+      "Sistema web desarrollado durante mis prácticas para centralizar procesos de ventas, cotizaciones, caja, inventario y gestión operativa en una sola plataforma.",
+    image: "assets/images/projects/erp-gestion-comercial/cover.png",
+    imageAlt: "Captura del dashboard del ERP de Gestión Comercial y Operativa",
+    technologies: [
+      "React",
+      "PHP",
+      "MySQL",
+      "JavaScript",
+      "HTML",
+      "CSS",
+      "API REST",
+    ],
+    status: "En desarrollo (Prácticas Profesionales)",
+    role: "Desarrolladora Full Stack",
+    objective:
+      "Digitalizar y organizar los procesos internos de gestión comercial y operativa, reduciendo el trabajo manual y mejorando el control de la información.",
+    problem:
+      "Antes del sistema, varias tareas se manejaban de forma dispersa o manual, lo que podía generar demoras, errores de registro y poca visibilidad sobre ventas, caja, inventario y documentos comerciales.",
+    fullDescription:
+      "Desarrollé un sistema ERP web como parte de mis prácticas profesionales. El proyecto fue realizado bajo un acuerdo de confidencialidad, por lo que la información pública se presenta de forma general y sin mencionar el nombre de la empresa. El sistema permite gestionar procesos como ventas, cotizaciones, caja, inventario y otros módulos operativos desde una interfaz centralizada, mejorando la organización y el seguimiento de la información.",
+    architecture:
+      "Frontend en React, backend en PHP, base de datos en MySQL y comunicación entre capas mediante API REST.",
+    features: [
+      "Gestión de ventas",
+      "Cotizaciones",
+      "Caja e ingresos/egresos",
+      "Inventario",
+      "Registro y consulta de datos",
+      "Reportes operativos",
+      "Control de usuarios y accesos",
+      "Seguimiento de procesos internos",
+    ],
+    gallery: [
+      "assets/images/projects/erp-gestion-comercial/screenshot-uno.png",
+    ],
+    videoEmbed: "",
+    // YouTube: "https://www.youtube.com/watch?v=XXXXXXXX"
+    // Local:   "assets/videos/projects/erp-gestion-comercial/demo.mp4"
+    participation:
+      "Participé en el diseño e implementación de interfaces, desarrollo de módulos funcionales, integración con la base de datos, consumo de servicios API y mejoras de experiencia de usuario.",
+    challenges:
+      "Organizar correctamente los módulos para que la información se mantuviera consistente entre ventas, caja e inventario, además de adaptar la interfaz a las necesidades operativas reales del sistema.",
+    solutions:
+      "Se estructuró la lógica por módulos, se validaron flujos de registro y actualización de datos, y se mejoró la interacción del usuario para hacer el sistema más claro y ordenado.",
+    learnings:
+      "Fortalecí mis conocimientos en desarrollo web, integración frontend-backend, manejo de bases de datos, organización de módulos de negocio y trabajo en un entorno real de prácticas.",
     links: {
       github: "",
       demo: "",

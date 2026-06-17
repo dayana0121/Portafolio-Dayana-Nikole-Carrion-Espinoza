@@ -47,7 +47,7 @@ function renderHeader() {
   const logo = document.querySelector("[data-profile-name-short]");
   if (logo) {
     const firstName = profile.name.split(" ")[0] || profile.name;
-    logo.innerHTML = `${escapeHtml(firstName)}`;
+    logo.innerHTML = `${escapeHtml(profile.name)}`;
   }
 }
 
@@ -332,7 +332,7 @@ function renderFooter() {
     <div class="container">
       <div class="footer__grid">
         <div>
-          <p class="footer__brand-name">${escapeHtml(profile.name.split(" ")[0] || profile.name)}</p>
+          <p class="footer__brand-name">${escapeHtml(profile.name)}</p>
           <p class="footer__tagline">${escapeHtml(profile.title)}</p>
         </div>
         <div>
