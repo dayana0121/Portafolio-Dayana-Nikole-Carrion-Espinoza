@@ -58,7 +58,7 @@
 
 .hero__content {
   display: grid;
-  /*grid-template-columns: 1fr 1fr;*/
+  /*agregar esto para la foto :grid-template-columns: 1fr 1fr;*/
   gap: var(--space-3xl);
   align-items: center;
   position: relative;
