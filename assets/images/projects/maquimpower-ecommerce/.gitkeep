@@ -1,0 +1,9 @@
+Coloca aquí las imágenes de Maquimpower E-commerce:
+
+  cover.jpg o cover.png   → Portada (tarjeta + cabecera del detalle)
+  screenshot-*.png        → Galería (actualiza el array gallery en projects.js)
+
+Video local (opcional):
+  assets/videos/projects/maquimpower-ecommerce/demo.mp4
+
+Sitio desplegado → edita links.demo en js/data/projects.js

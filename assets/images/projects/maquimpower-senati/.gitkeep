@@ -1,0 +1,6 @@
+Coloca aquí las imágenes de este proyecto:
+
+  cover.jpg          → Imagen de portada (tarjeta y cabecera del detalle)
+  screenshot-*.jpg   → Capturas adicionales para la galería
+
+Luego actualiza las rutas en js/data/projects.js si usas otros nombres.

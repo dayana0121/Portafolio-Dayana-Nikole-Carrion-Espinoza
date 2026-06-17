@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Desarrolladora de software web en Lima. Experiencia en sistemas ERP, gestión empresarial, React, PHP, Python, MySQL y APIs REST.">
+  <meta name="author" content="Dayana Nikole Carrión Espinoza">
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Dayana Nikole Carrión Espinoza | Desarrolladora de Software">
+  <meta property="og:description" content="Desarrolladora de software web en Lima. Experiencia en sistemas ERP, gestión empresarial, React, PHP, Python, MySQL y APIs REST.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://dayanacarrionespinoza.com">
+  <meta property="og:image" content="assets/images/og-image.jpg">
+  <meta property="og:locale" content="es_ES">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Dayana Nikole Carrión Espinoza | Desarrolladora de Software">
+  <meta name="twitter:description" content="Desarrolladora de software web en Lima. Experiencia en sistemas ERP, gestión empresarial, React, PHP, Python, MySQL y APIs REST.">
+
+  <title>Dayana Nikole Carrión Espinoza | Desarrolladora de Software</title>
+
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="header" role="banner">
+    <div class="container header__inner">
+      <a href="#inicio" class="header__logo" data-profile-name-short aria-label="Ir al inicio">
+        Dayana Nikole Carrión Espinoza
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="Abrir menú de navegación" aria-expanded="false" aria-controls="main-nav">
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+      </button>
+
+      <nav class="nav" id="main-nav" aria-label="Navegación principal">
+        <ul class="nav__list">
+          <li><a href="#inicio" class="nav__link is-active" data-section="inicio">Inicio</a></li>
+          <li><a href="#sobre-mi" class="nav__link" data-section="sobre-mi">Sobre mí</a></li>
+          <li><a href="#habilidades" class="nav__link" data-section="habilidades">Habilidades</a></li>
+          <li><a href="#proyectos" class="nav__link" data-section="proyectos">Proyectos</a></li>
+          <li><a href="#timeline" class="nav__link" data-section="timeline">Trayectoria</a></li>
+          <li><a href="#contacto" class="nav__link" data-section="contacto">Contacto</a></li>
+        </ul>
+        <div class="nav__actions">
+          <button class="btn btn--icon theme-toggle" type="button" aria-label="Cambiar tema">
+            <span class="sr-only">Cambiar tema</span>
+          </button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero -->
+    <section id="inicio" class="hero section" aria-labelledby="hero-heading">
+      <div class="hero__bg" aria-hidden="true">
+        <div class="hero__gradient"></div>
+        <div class="hero__gradient hero__gradient--secondary"></div>
+        <div class="hero__grid"></div>
+      </div>
+      <div class="container">
+        <div class="hero__content" id="hero-content">
+          <!-- Renderizado dinámico desde js/data/profile.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Sobre mí -->
+    <section id="sobre-mi" class="about section" aria-labelledby="about-heading">
+      <div class="container">
+        <header class="section__header reveal">
+          <span class="section__label">Conóceme</span>
+          <h2 id="about-heading" class="section__title">Sobre mí</h2>
+          <p class="section__subtitle">Desarrollo de software con enfoque en sistemas web y soluciones empresariales.</p>
+        </header>
+        <div class="about__grid" id="about-content">
+          <!-- Renderizado dinámico -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Habilidades -->
+    <section id="habilidades" class="section" aria-labelledby="skills-heading">
+      <div class="container">
+        <header class="section__header reveal">
+          <span class="section__label">Stack técnico</span>
+          <h2 id="skills-heading" class="section__title">Habilidades</h2>
+          <p class="section__subtitle">Tecnologías y herramientas que utilizo en mi día a día.</p>
+        </header>
+        <div class="grid grid--skills" id="skills-content">
+          <!-- Renderizado dinámico -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Proyectos -->
+    <section id="proyectos" class="projects section" aria-labelledby="projects-heading">
+      <div class="container">
+        <header class="section__header reveal">
+          <span class="section__label">Portafolio</span>
+          <h2 id="projects-heading" class="section__title">Proyectos</h2>
+          <p class="section__subtitle">Soluciones que demuestran mi experiencia técnica y capacidad de resolver problemas.</p>
+        </header>
+        <div id="projects-content">
+          <!-- Renderizado dinámico -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Línea de tiempo -->
+    <section id="timeline" class="section" aria-labelledby="timeline-heading">
+      <div class="container">
+        <header class="section__header reveal">
+          <span class="section__label">Trayectoria</span>
+          <h2 id="timeline-heading" class="section__title">Experiencia y formación</h2>
+          <p class="section__subtitle">Mi recorrido profesional y académico.</p>
+        </header>
+        <div class="timeline" id="timeline-content">
+          <!-- Renderizado dinámico -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto" class="contact section" aria-labelledby="contact-heading">
+      <div class="container">
+        <header class="section__header reveal">
+          <span class="section__label">Hablemos</span>
+          <h2 id="contact-heading" class="section__title">Contacto</h2>
+          <p class="section__subtitle">¿Interesado en trabajar juntos? Escríbeme.</p>
+        </header>
+        <div class="contact__grid" id="contact-content">
+          <!-- Renderizado dinámico -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer id="site-footer" class="footer" role="contentinfo">
+    <!-- Renderizado dinámico -->
+  </footer>
+
+  <!-- Botón volver arriba -->
+  <button class="back-to-top" type="button" aria-label="Volver arriba">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 15l-6-6-6 6"/></svg>
+  </button>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

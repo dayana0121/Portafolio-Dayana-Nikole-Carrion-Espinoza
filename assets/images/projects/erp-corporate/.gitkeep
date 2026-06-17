@@ -1,0 +1,9 @@
+Coloca aquí las imágenes de ERP Corporate:
+
+  cover.png            → Portada (tarjeta + cabecera del detalle)
+  screenshot-*.png     → Galería (actualiza gallery en js/data/projects.js)
+
+Video local (opcional):
+  assets/videos/projects/erp-corporate/demo.mp4
+
+Equipo → edita el array team en js/data/projects.js con los nombres reales.

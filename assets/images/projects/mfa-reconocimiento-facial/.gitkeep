@@ -1,0 +1,7 @@
+Coloca aquí las imágenes del proyecto MFA:
+
+  cover.png            → Dashboard analítico (portada)
+  screenshot-*.png     → Galería (actualiza gallery en js/data/projects.js)
+
+Video local (opcional):
+  assets/videos/projects/mfa-reconocimiento-facial/demo.mp4

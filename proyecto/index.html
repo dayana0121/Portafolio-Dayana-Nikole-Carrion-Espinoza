@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Detalle del proyecto">
+  <meta name="robots" content="index, follow">
+
+  <title>Proyecto | Portafolio</title>
+
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/main.css">
+</head>
+<body>
+  <header class="header is-scrolled" role="banner">
+    <div class="container header__inner">
+      <a href="../index.html" class="header__logo" aria-label="Volver al inicio">
+        Portafolio
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="Abrir menú de navegación" aria-expanded="false" aria-controls="main-nav">
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+      </button>
+
+      <nav class="nav" id="main-nav" aria-label="Navegación principal">
+        <ul class="nav__list">
+          <li><a href="../index.html#inicio" class="nav__link">Inicio</a></li>
+          <li><a href="../index.html#proyectos" class="nav__link">Proyectos</a></li>
+          <li><a href="../index.html#contacto" class="nav__link">Contacto</a></li>
+        </ul>
+        <div class="nav__actions">
+          <button class="btn btn--icon theme-toggle" type="button" aria-label="Cambiar tema">
+            <span class="sr-only">Cambiar tema</span>
+          </button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="project-detail" class="project-detail">
+    <!-- Renderizado dinámico desde js/pages/project-detail.js -->
+  </main>
+
+  <button class="back-to-top" type="button" aria-label="Volver arriba">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 15l-6-6-6 6"/></svg>
+  </button>
+
+  <script type="module" src="../js/project.js"></script>
+</body>
+</html>
