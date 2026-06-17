@@ -66,6 +66,8 @@ function renderHero() {
         <a href="#contacto" class="btn btn--secondary">Contactarme</a>
       </div>
     </div>
+    <!-- Foto de perfil -->
+    `/*
     <div class="hero__photo-wrapper reveal reveal-delay-2">
       <div class="hero__photo">
         <div class="hero__photo-ring" aria-hidden="true"></div>
@@ -75,7 +77,7 @@ function renderHero() {
         </div>
       </div>
     </div>
-  `;
+  */;
 
   /* Intentar cargar foto si existe */
   const photoEl = container.querySelector("[data-hero-photo]");
